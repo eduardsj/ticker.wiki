@@ -1,0 +1,2 @@
+Welcome to the ticker wiki!
+ It`s bitcoin ticker app. Setup put in on Your web server and open in browser. Domain name will be assigned by server due to file location and other server settings. Functionality: ticker based on php/JavaScript/BootstrapV4 and V3(Multiselect)/jQuery. Structure : in root directory index.php file and other needed files in folder library.
